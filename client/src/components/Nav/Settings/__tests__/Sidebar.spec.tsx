@@ -18,6 +18,8 @@ const ctx: SettingsContextValue = {
   allowAccountDeletion: true,
   aboutEnabled: false,
   engineTTS: 'browser',
+  langfuseFanoutEnabled: false,
+  langfuseConnectionAccess: false,
 };
 
 function setup(extra: Partial<SettingsContextValue> = {}, query = '') {
